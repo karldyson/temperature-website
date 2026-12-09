@@ -1,5 +1,7 @@
 # temperature-website
 
+> **There's a newer version of this:** [environment-webapp](https://github.com/karldyson/environment-webapp) still opens on the outside temperature, and adds humidity, CO2 and graphs for every location.
+
 # Introduction
 
 This is a really basic website that grabs the current temperature from prometheus and displays a table.
